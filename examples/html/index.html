@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tivrin Embeddable Live Job Board &amp; Hiring Badge — HTML Demo</title>
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; background: #09090b; color: #f8fafc; padding: 32px 20px; }
+    main { max-width: 900px; margin: 0 auto; display: grid; gap: 32px; }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.02em; }
+    p.sub { margin: 0; color: #94a3b8; line-height: 1.5; }
+    section { display: grid; gap: 12px; }
+    h2 { margin: 0; font-size: 18px; color: #e2e8f0; }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+    .credit { font-size: 12px; color: #94a3b8; }
+    .credit a { color: #facc15; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Tivrin Embeddable Live Job Board &amp; Hiring Badges</h1>
+      <p class="sub">Zero-dependency Shadow DOM widget, iframe embed, and live SVG Hiring Badge — synced from verified company career portals.</p>
+    </header>
+
+    <section>
+      <h2>1. One-Line Shadow DOM Job Board (Dark Theme — Remote Worldwide)</h2>
+      <script
+        async
+        src="https://tivrin.com/api/widget/embed.js"
+        data-topic="remote"
+        data-theme="dark"
+        data-limit="8"
+        data-title="Live Remote Roles"
+      ></script>
+      <p class="credit"><a href="https://tivrin.com/widgets" rel="nofollow noopener" target="_blank">Jobs powered by Tivrin</a></p>
+    </section>
+
+    <section>
+      <h2>2. Campus / City / Role Filtered Embed (Light Theme — Iframe Mode)</h2>
+      <iframe
+        src="https://tivrin.com/widgets/frame?topic=ai-ml&amp;theme=light&amp;limit=6&amp;title=Live+AI+%26+ML+Openings"
+        title="Live AI &amp; ML Openings — Tivrin"
+        loading="lazy"
+        style="width:100%;min-height:460px;border:0;border-radius:20px;"
+      ></iframe>
+      <p class="credit"><a href="https://tivrin.com/widgets" rel="nofollow noopener" target="_blank">Jobs powered by Tivrin</a></p>
+    </section>
+
+    <section>
+      <h2>3. Live Employer "Hiring on Tivrin" SVG Badges</h2>
+      <div class="badge-row">
+        <a href="https://tivrin.com/companies" rel="nofollow noopener" target="_blank">
+          <img src="https://tivrin.com/api/badge/hiring/accenture-53?theme=dark" alt="Hiring on Tivrin (Dark Badge)" height="44" />
+        </a>
+        <a href="https://tivrin.com/companies" rel="nofollow noopener" target="_blank">
+          <img src="https://tivrin.com/api/badge/hiring/accenture-53?theme=light" alt="Hiring on Tivrin (Light Badge)" height="44" />
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

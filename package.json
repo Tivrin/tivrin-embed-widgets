@@ -1,0 +1,32 @@
+{
+  "name": "tivrin-embed-widgets",
+  "version": "1.0.0",
+  "description": "Drop-in HTML, React, Next.js, Vue, Svelte, Webflow, Framer & Notion examples for embedding Tivrin live job boards (/widgets) and live SVG Hiring Badges (/api/badge/hiring/[slug]).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://tivrin.com/widgets",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tivrin/tivrin-embed-widgets.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "tivrin",
+    "job-board",
+    "widget",
+    "embed",
+    "react",
+    "nextjs",
+    "vue",
+    "svelte",
+    "webflow",
+    "notion",
+    "hiring-badge",
+    "svg-badge"
+  ]
+}

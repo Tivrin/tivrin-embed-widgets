@@ -1,0 +1,57 @@
+#!/usr/bin/env node
+/**
+ * CI verification for tivrin-embed-widgets:
+ * 1. Verifies all framework/platform example files exist and include rel="nofollow" compliance.
+ * 2. Verifies zero visible UTM query strings and clean copy rules.
+ * 3. Verifies live Employer Hiring SVG Badge returns HTTP 200 image/svg+xml on tivrin.com.
+ */
+
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, "..");
+
+const EXPECTED_FILES = [
+  "examples/html/index.html",
+  "examples/react/TivrinJobsWidget.tsx",
+  "examples/nextjs/app/jobs-board/page.tsx",
+  "examples/vue/TivrinJobsWidget.vue",
+  "examples/svelte/TivrinJobsWidget.svelte",
+  "examples/notion-webflow-framer/README.md",
+  "README.md",
+];
+
+async function main() {
+  for (const rel of EXPECTED_FILES) {
+    const full = path.join(ROOT, rel);
+    assert.ok(fs.existsSync(full), `Missing expected example file: ${rel}`);
+    const content = fs.readFileSync(full, "utf8");
+    assert.ok(content.includes("tivrin.com"), `${rel} must reference tivrin.com`);
+    assert.ok(content.includes('rel="nofollow'), `${rel} must include rel="nofollow" compliance`);
+    assert.ok(!/\?utm_/i.test(content), `${rel} must not contain visible UTM query strings`);
+    assert.ok(!/free for job seekers/i.test(content), `${rel} copy-rule check`);
+  }
+  console.log(`PASS: ${EXPECTED_FILES.length}/${EXPECTED_FILES.length} embed templates verified (rel="nofollow" + clean links)`);
+
+  // Verify live SVG badge endpoint
+  const badgeRes = await fetch("https://tivrin.com/api/badge/hiring/accenture-53?theme=dark", {
+    headers: { "User-Agent": "TivrinEmbedWidgetsCI/1.0" },
+    signal: AbortSignal.timeout(15000),
+  });
+  assert.equal(badgeRes.status, 200, `Expected 200 on live SVG badge, got ${badgeRes.status}`);
+  const ct = badgeRes.headers.get("content-type") || "";
+  assert.ok(ct.includes("image/svg+xml"), `Expected image/svg+xml, got ${ct}`);
+  const svg = await badgeRes.text();
+  assert.ok(svg.includes("<svg"), "Valid SVG document returned");
+  console.log("PASS: live /api/badge/hiring/accenture-53 returned HTTP 200 image/svg+xml");
+
+  console.log("ALL WIDGET TEMPLATE CHECKS PASSED.");
+}
+
+main().catch((err) => {
+  console.error("VERIFICATION FAILED:", err);
+  process.exit(1);
+});
