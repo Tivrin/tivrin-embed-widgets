@@ -36,17 +36,28 @@ async function main() {
   }
   console.log(`PASS: ${EXPECTED_FILES.length}/${EXPECTED_FILES.length} embed templates verified (rel="nofollow" + clean links)`);
 
-  // Verify live SVG badge endpoint
-  const badgeRes = await fetch("https://tivrin.com/api/badge/hiring/accenture-53?theme=dark", {
-    headers: { "User-Agent": "TivrinEmbedWidgetsCI/1.0" },
-    signal: AbortSignal.timeout(15000),
-  });
-  assert.equal(badgeRes.status, 200, `Expected 200 on live SVG badge, got ${badgeRes.status}`);
-  const ct = badgeRes.headers.get("content-type") || "";
-  assert.ok(ct.includes("image/svg+xml"), `Expected image/svg+xml, got ${ct}`);
-  const svg = await badgeRes.text();
-  assert.ok(svg.includes("<svg"), "Valid SVG document returned");
-  console.log("PASS: live /api/badge/hiring/accenture-53 returned HTTP 200 image/svg+xml");
+  // Verify live widget builder, embed script, iframe & SVG badge endpoints
+  const liveChecks = [
+    ["https://tivrin.com/widgets", "text/html"],
+    ["https://tivrin.com/widgets/frame?topic=remote&theme=dark&limit=5", "text/html"],
+    ["https://tivrin.com/api/widget/embed.js", "javascript"],
+    ["https://tivrin.com/api/badge/hiring/accenture-53?theme=dark", "image/svg+xml"],
+  ];
+  for (const [url, expectedCt] of liveChecks) {
+    const res = await fetch(url, {
+      headers: { "User-Agent": "TivrinEmbedWidgetsCI/1.0" },
+      signal: AbortSignal.timeout(15000),
+    });
+    assert.equal(res.status, 200, `Expected 200 on ${url}, got ${res.status}`);
+    const ct = res.headers.get("content-type") || "";
+    assert.ok(ct.includes(expectedCt), `Expected ${expectedCt} on ${url}, got ${ct}`);
+    const body = await res.text();
+    assert.ok(body.length > 100, `Expected non-empty body on ${url}`);
+    if (expectedCt === "image/svg+xml") {
+      assert.ok(body.includes("<svg"), "Valid SVG document returned");
+    }
+    console.log(`PASS: live ${url} returned HTTP 200 (${ct.split(";")[0]})`);
+  }
 
   console.log("ALL WIDGET TEMPLATE CHECKS PASSED.");
 }
