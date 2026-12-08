@@ -12,7 +12,7 @@
 
 **Drop-in HTML, React, Next.js, Vue, Svelte, Webflow, Framer & Notion templates for embedding live verified job boards and real-time SVG Hiring Badges.**
 
-Add a zero-maintenance, auto-updating job board to any university placement page, developer community, newsletter, or company careers site — powered by [**Tivrin**](https://tivrin.com) (**600,000+ open opportunities across 33,000+ employers**).
+Add a zero-maintenance, auto-updating job board to any university placement page, developer community, newsletter, or company careers site — powered by [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**).
 
 <p>
   <a href="https://github.com/Tivrin/tivrin-embed-widgets/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Tivrin/tivrin-embed-widgets/ci.yml?label=Templates%20CI&style=for-the-badge" alt="CI Status" /></a>
@@ -104,9 +104,9 @@ Display your company's real-time open role count on GitHub READMEs, company site
 
 ## Interactive Widget Builder & Ecosystem
 
-- **Interactive Visual Builder:** [tivrin.com/widgets](https://tivrin.com/widgets)
+- **Interactive Visual Builder:** [tivrin.com/widgets](https://tivrin.com/widgets) · **2026 Hiring Pulse Report:** [tivrin.com/reports/hiring-pulse-2026](https://tivrin.com/reports/hiring-pulse-2026)
+- **Public Zero-Auth MCP Endpoint:** [`https://tivrin.com/mcp/public`](https://tivrin.com/mcp/public) · **Official MCP Server:** [`Tivrin/tivrin-mcp-server`](https://github.com/Tivrin/tivrin-mcp-server)
 - **Live Discord / Slack / Telegram Alert Bot:** [`Tivrin/tivrin-job-alerts-bot`](https://github.com/Tivrin/tivrin-job-alerts-bot)
-- **Official MCP Server (`tivrin-mcp`):** [`Tivrin/tivrin-mcp-server`](https://github.com/Tivrin/tivrin-mcp-server)
-- **1-Click Auto-Apply Extension:** [AI Job Copilot by Tivrin](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
+- **1-Click Auto-Apply Extension & Apps:** [Browser Extension (Chrome, Edge, Firefox, Opera)](https://tivrin.com/extension) · [Download Desktop & Mobile Apps](https://tivrin.com/download) · [Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
 
-MIT License © 2026 [Tivrin](https://tivrin.com/go/github)
+MIT License © 2026 [Tivrin](https://tivrin.com)
