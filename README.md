@@ -92,6 +92,16 @@ Display your company's real-time open role count on GitHub READMEs, company site
 
 ---
 
+## For Hiring Teams & Staffing Agencies
+
+- [**AI Job Description & Scorecard Generator**](https://tivrin.com/tools/jd-generator) — Generate a structured JD, hiring rubric, and instant 20-second job post link.
+- [**Hiring Cost & ROI Calculator**](https://tivrin.com/tools/hiring-cost-calculator) — Compare traditional recruiting fees against AI-screened hiring workflows.
+- [**Staffing Agency Pro**](https://tivrin.com/agencies) — Share zero-login client shortlists and run multi-client hiring pipelines.
+- [**Hiring Autopilot for Employers**](https://tivrin.com/employers) — Bot Shield verification, live candidate preview, and 25 AI screens per role.
+- [**Embeddable Job Widgets & Hiring Badges**](https://tivrin.com/widgets) · [**Tivrin on GitHub**](https://tivrin.com/go/github)
+
+---
+
 ## Interactive Widget Builder & Ecosystem
 
 - **Interactive Visual Builder:** [tivrin.com/widgets](https://tivrin.com/widgets)
@@ -99,4 +109,4 @@ Display your company's real-time open role count on GitHub READMEs, company site
 - **Official MCP Server (`tivrin-mcp`):** [`Tivrin/tivrin-mcp-server`](https://github.com/Tivrin/tivrin-mcp-server)
 - **1-Click Auto-Apply Extension:** [AI Job Copilot by Tivrin](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
 
-MIT License © 2026 [Tivrin](https://tivrin.com)
+MIT License © 2026 [Tivrin](https://tivrin.com/go/github)
