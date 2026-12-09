@@ -12,7 +12,7 @@
 
 **Drop-in HTML, React, Next.js, Vue, Svelte, Webflow, Framer & Notion templates for embedding live verified job boards and real-time SVG Hiring Badges.**
 
-Add a zero-maintenance, auto-updating job board to any university placement page, developer community, newsletter, or company careers site — powered by [**Tivrin**](https://tivrin.com) (**465,000+ open roles across 34,000+ employers in 21+ global markets**).
+Add a zero-maintenance, auto-updating job board to any university placement page, developer community, newsletter, or company careers site — powered by [**Tivrin**](https://tivrin.com) (**500,000+ verified direct-employer roles across 34,000+ employers in 28 global markets**).
 
 <p>
   <a href="https://github.com/Tivrin/tivrin-embed-widgets/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Tivrin/tivrin-embed-widgets/ci.yml?label=Templates%20CI&style=for-the-badge" alt="CI Status" /></a>
@@ -108,5 +108,15 @@ Display your company's real-time open role count on GitHub READMEs, company site
 - **Public Zero-Auth MCP Endpoint:** [`https://tivrin.com/mcp/public`](https://tivrin.com/mcp/public) · **Official MCP Server:** [`Tivrin/tivrin-mcp-server`](https://github.com/Tivrin/tivrin-mcp-server)
 - **Live Discord / Slack / Telegram Alert Bot:** [`Tivrin/tivrin-job-alerts-bot`](https://github.com/Tivrin/tivrin-job-alerts-bot)
 - **1-Click Auto-Apply Extension & Apps:** [Browser Extension (Chrome, Edge, Firefox, Opera)](https://tivrin.com/extension) · [Download Desktop & Mobile Apps](https://tivrin.com/download) · [Chrome Web Store](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
+
+
+## Tivrin Live Tools & Feeds (`500,000+` Verified Roles · `28` Markets)
+
+- **100%-Remote Global Jobs XML Feed (`10,700+` roles):** [`https://tivrin.com/feeds/generic-remote.xml`](https://tivrin.com/feeds/generic-remote.xml)
+- **Global Visa Sponsor & Eligibility Checker:** [tivrin.com/tools/visa-checker](https://tivrin.com/tools/visa-checker)
+- **ATS Resume vs JD Match:** [tivrin.com/tools/jd-match](https://tivrin.com/tools/jd-match)
+- **Global Offer Compare:** [tivrin.com/tools/offer-compare](https://tivrin.com/tools/offer-compare)
+- **ATS Resume Score:** [tivrin.com/tools/resume-score](https://tivrin.com/tools/resume-score)
+- **MCP Server (`tivrin-mcp-server 1.3.1`, 9 Tools):** [Connector Docs](https://tivrin.com/connector) (`npx -y github:Tivrin/tivrin-mcp-server` or `https://tivrin.com/mcp/public`)
 
 MIT License © 2026 [Tivrin](https://tivrin.com)
