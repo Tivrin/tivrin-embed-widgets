@@ -16,7 +16,7 @@ Add a zero-maintenance, auto-updating job board to any university placement page
 
 <p>
   <a href="https://github.com/Tivrin/tivrin-embed-widgets/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Tivrin/tivrin-embed-widgets/ci.yml?label=Templates%20CI&style=for-the-badge" alt="CI Status" /></a>
-  <a href="https://tivrin.com/widgets"><img src="https://img.shields.io/badge/Live_Widget_Builder-tivrin.com%2Fwidgets-111111?style=for-the-badge&logoColor=FACC15" alt="Widget Builder" /></a>
+  <a href="https://tivrin.com/widgets"><img src="https://img.shields.io/badge/Live_Widget_Builder-tivrin.com%2Fwidgets-111111?style=for-the-badge&logoColor=8FA2FF" alt="Widget Builder" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=for-the-badge" alt="MIT License" /></a>
 </p>
 
